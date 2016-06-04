@@ -75,3 +75,31 @@ zone "wt11.ephec-ti.be"{
 \</html>  
 
 
+      \# mkdir /var/www/b2b.ephec-ti.be/public_html  
+      \# nano  /var/www/b2b.ephec-ti.be/public_html/index.html  
+
+\- exemple de page:  
+\<html>  
+  \<head>  
+    \<title>Welcome to wt11\</title>  
+  \</head>  
+  \<body>  
+    \<h1>Success!  woodytoys is working!\</h1>  
+    \<p> (b2b) \</p>  
+  \</body>  
+\</html>  
+
+
+      \# mkdir /var/www/intranet.ephec-ti.be/public_html  
+      \# nano  /var/www/intranet.ephec-ti.be/public_html/index.html  
+
+\- exemple de page:  
+\<html>  
+  \<head>  
+    \<title>Welcome to wt11\</title>  
+  \</head>  
+  \<body>  
+    \<h1>Success!  woodytoys is working!\</h1>  
+    \<p> (intranet) \</p>  
+  \</body>  
+\</html>  
