@@ -9,5 +9,35 @@ Bienvenu sur notre wiki!
 
 - créer le fichier de dossier "zones" 
 
-    # mkdir /etc/bind/zones
+    \# mkdir /etc/bind/zones
+
+- copier le ficher de base (/etc/bind/db.local)
+
+    \# cp /etc/bind/db.local /etc/bind/zones/db.wt11.ephec-ti.be
+
+- le configurer 
+
+    \# nano /etc/bind/zones/db.wt11.ephec-ti.be
+
+;
+; BIND data file for local loopback interface
+;
+$TTL    604800
+@       IN      SOA     bind.wt11.ephec-ti.be. mail.wt11.ephec-ti.be. (
+                              4         ; Serial
+                           3000         ; Refresh
+                           3600         ; Retry
+                        2419200         ; Expire
+                         604800 )       ; Negative Cache TTL
+;
+@       IN      NS      bind.wt11.ephec-ti.be.
+
+bind    IN      A       51.255.40.216
+www     IN      A       51.255.40.216
+b2b     IN      A       51.255.40.216
+intranet        IN      A       51.255.40.216
+@       IN      A       51.255.40.216
+mail.wt11.ephec-ti.be   IN      A       51.255.40.216
+wt11.ephec-ti.be        IN      MX      10      mail.wt11.ephec-ti.be
+
 
