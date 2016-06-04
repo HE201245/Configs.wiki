@@ -16,12 +16,12 @@ Bienvenu sur notre wiki!
 - copier le ficher de base (/etc/bind/db.local)
 
 
-    \# cp /etc/bind/db.local /etc/bind/zones/db.wt11.ephec-ti.be
+>    # cp /etc/bind/db.local /etc/bind/zones/db.wt11.ephec-ti.be
 
 - le configurer 
 
 
-    \# nano /etc/bind/zones/db.wt11.ephec-ti.be
+>    # nano /etc/bind/zones/db.wt11.ephec-ti.be
      
 ;  
 ; BIND data file for local loopback interface  
@@ -54,7 +54,7 @@ zone "wt11.ephec-ti.be"{
 - redémarrer le service
 
 
-       \# service bind9 restart
+>    # service bind9 restart
 
 
 ## Apache2 :
@@ -62,13 +62,13 @@ zone "wt11.ephec-ti.be"{
 - installer apache2
 
 
->      # apt-get install apache2
+>    # apt-get install apache2
 
 - créer les dossiers et y placer les pages web  
 
 
->       # mkdir /var/www/www.ephec-ti.be/public_html  
-       # nano  /var/www/www.ephec-ti.be/public_html/index.html  
+>      # mkdir /var/www/www.ephec-ti.be/public_html  
+>      # nano  /var/www/www.ephec-ti.be/public_html/index.html  
 
 \- exemple de page:  
 \<html>  
@@ -83,7 +83,7 @@ zone "wt11.ephec-ti.be"{
 
 
 >      # mkdir /var/www/b2b.ephec-ti.be/public_html  
-      # nano  /var/www/b2b.ephec-ti.be/public_html/index.html  
+>      # nano  /var/www/b2b.ephec-ti.be/public_html/index.html  
 
 \- exemple de page:  
 \<html>  
