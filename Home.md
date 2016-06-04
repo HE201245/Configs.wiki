@@ -67,8 +67,8 @@ zone "wt11.ephec-ti.be"{
 - créer les dossiers et y placer les pages web  
 
 
->      \# mkdir /var/www/www.ephec-ti.be/public_html  
-      \# nano  /var/www/www.ephec-ti.be/public_html/index.html  
+>      # mkdir /var/www/www.ephec-ti.be/public_html  
+       # nano  /var/www/www.ephec-ti.be/public_html/index.html  
 
 \- exemple de page:  
 \<html>  
@@ -82,7 +82,7 @@ zone "wt11.ephec-ti.be"{
 \</html>  
 
 
-      # mkdir /var/www/b2b.ephec-ti.be/public_html  
+>     # mkdir /var/www/b2b.ephec-ti.be/public_html  
       # nano  /var/www/b2b.ephec-ti.be/public_html/index.html  
 
 \- exemple de page:  
@@ -97,7 +97,7 @@ zone "wt11.ephec-ti.be"{
 \</html>  
 
 
-      # mkdir /var/www/intranet.ephec-ti.be/public_html  
+>     # mkdir /var/www/intranet.ephec-ti.be/public_html  
       # nano  /var/www/intranet.ephec-ti.be/public_html/index.html  
 
 \- exemple de page:  
