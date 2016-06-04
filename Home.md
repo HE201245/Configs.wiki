@@ -5,17 +5,21 @@ Bienvenu sur notre wiki!
 ## DNS :
 - installer bind 9
 
+
     \# sudo apt-get install bind9
 
 - créer le fichier de dossier "zones" 
+
 
     \# mkdir /etc/bind/zones
 
 - copier le ficher de base (/etc/bind/db.local)
 
+
     \# cp /etc/bind/db.local /etc/bind/zones/db.wt11.ephec-ti.be
 
 - le configurer 
+
 
     \# nano /etc/bind/zones/db.wt11.ephec-ti.be
      
@@ -49,6 +53,7 @@ zone "wt11.ephec-ti.be"{
 
 - redémarrer le service
 
+
        \# service bind9 restart
 
 
@@ -56,9 +61,11 @@ zone "wt11.ephec-ti.be"{
 
 - installer apache2
 
+
       \# apt-get install apache2
 
 - créer les dossiers et y placer les pages web 
+
 
       \# mkdir /var/www/www.ephec-ti.be/public_html  
       \# nano  /var/www/www.ephec-ti.be/public_html/index.html  
@@ -90,8 +97,8 @@ zone "wt11.ephec-ti.be"{
 \</html>  
 
 
-      \# mkdir /var/www/intranet.ephec-ti.be/public_html  
-      \# nano  /var/www/intranet.ephec-ti.be/public_html/index.html  
+      # mkdir /var/www/intranet.ephec-ti.be/public_html  
+      # nano  /var/www/intranet.ephec-ti.be/public_html/index.html  
 
 \- exemple de page:  
 \<html>  
