@@ -137,3 +137,14 @@ DocumentRoot /var/www/intranet.wt11.ephec-ti.be/public_html
 ServerName wt11.ephec-ti.be  
 ServerAlias intranet.wt11.ephec-ti.be  
 
+- accorder les nouveaux hostfiles virtuelles
+
+>      # a2ensite www.wt11.ephec-ti.be.conf
+>      # a2ensite b2b.wt11.ephec-ti.be.conf
+>      # a2ensite intranet.wt11.ephec-ti.be.conf
+
+- redémarrer le tout
+
+>      # service apache2 restart
+
+
