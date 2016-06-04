@@ -36,6 +36,9 @@ bind    IN      A       51.255.40.216
 www     IN      A       51.255.40.216  
 b2b     IN      A       51.255.40.216  
 intranet        IN      A       51.255.40.216   
+@       IN      A       51.255.40.216  
+mail.wt11.ephec-ti.be   IN      A       51.255.40.216  
+wt11.ephec-ti.be        IN      MX      10      mail.wt11.ephec-ti.be  
 
 - configurer /etc/bind/named.conf.local (nano)
 
