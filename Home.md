@@ -52,3 +52,24 @@ zone "wt11.ephec-ti.be"{
        \# service bind9 restart
 
 
+## Apache2 :
+
+- installer apache2
+
+      \# apt-get install apache2
+
+- créer les dossiers et y placer les pages web 
+
+      \# mkdir /var/www/www.ephec-ti.be/public_html
+      \# nano  /var/www/www.ephec-ti.be/public_html/index.html
+
+<html>  
+  <head>  
+    <title>Welcome to wt11</title>  
+  </head>  
+  <body>  
+    <h1>Success!  woodytoys is working!</h1>  
+        <p> (www)</p>  
+  </body>  
+</html>  
+
