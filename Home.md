@@ -19,9 +19,9 @@ Bienvenu sur notre wiki!
 
     \# nano /etc/bind/zones/db.wt11.ephec-ti.be
      
-;
-; BIND data file for local loopback interface
-;
+;\n
+; BIND data file for local loopback interface\n
+;\n
 $TTL    604800
 @       IN      SOA     bind.wt11.ephec-ti.be. mail.wt11.ephec-ti.be. (
                               4         ; Serial
