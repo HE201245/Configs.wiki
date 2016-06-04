@@ -35,9 +35,17 @@ $TTL    604800
 bind    IN      A       51.255.40.216  
 www     IN      A       51.255.40.216  
 b2b     IN      A       51.255.40.216  
-intranet        IN      A       51.255.40.216  
-@       IN      A       51.255.40.216  
-mail.wt11.ephec-ti.be   IN      A       51.255.40.216  
-wt11.ephec-ti.be        IN      MX      10      mail.wt11.ephec-ti.be  
-      
+intranet        IN      A       51.255.40.216   
+
+- configurer /etc/bind/named.conf.local (nano)
+
+zone "wt11.ephec-ti.be"{  
+        type master;  
+        file "/etc/bind/zones/db.wt11.ephec-ti.be";  
+};  
+
+- redémarrer le service
+
+       \# service bind9 restart
+
 
