@@ -98,7 +98,7 @@ zone "wt11.ephec-ti.be"{
 
 
 >      # mkdir /var/www/intranet.ephec-ti.be/public_html  
-      # nano  /var/www/intranet.ephec-ti.be/public_html/index.html  
+>      # nano  /var/www/intranet.ephec-ti.be/public_html/index.html  
 
 \- exemple de page:  
 \<html>  
