@@ -6,12 +6,12 @@ Bienvenu sur notre wiki!
 - installer bind 9
 
 
-    \# sudo apt-get install bind9
+>    # sudo apt-get install bind9
 
 - créer le fichier de dossier "zones" 
 
 
-    \# mkdir /etc/bind/zones
+>    # mkdir /etc/bind/zones
 
 - copier le ficher de base (/etc/bind/db.local)
 
@@ -62,12 +62,12 @@ zone "wt11.ephec-ti.be"{
 - installer apache2
 
 
-      \# apt-get install apache2
+>      # apt-get install apache2
 
 - créer les dossiers et y placer les pages web  
 
 
->      # mkdir /var/www/www.ephec-ti.be/public_html  
+>       # mkdir /var/www/www.ephec-ti.be/public_html  
        # nano  /var/www/www.ephec-ti.be/public_html/index.html  
 
 \- exemple de page:  
@@ -82,7 +82,7 @@ zone "wt11.ephec-ti.be"{
 \</html>  
 
 
->     # mkdir /var/www/b2b.ephec-ti.be/public_html  
+>      # mkdir /var/www/b2b.ephec-ti.be/public_html  
       # nano  /var/www/b2b.ephec-ti.be/public_html/index.html  
 
 \- exemple de page:  
@@ -97,7 +97,7 @@ zone "wt11.ephec-ti.be"{
 \</html>  
 
 
->     # mkdir /var/www/intranet.ephec-ti.be/public_html  
+>      # mkdir /var/www/intranet.ephec-ti.be/public_html  
       # nano  /var/www/intranet.ephec-ti.be/public_html/index.html  
 
 \- exemple de page:  
