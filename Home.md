@@ -110,3 +110,30 @@ zone "wt11.ephec-ti.be"{
     \<p> (intranet) \</p>  
   \</body>  
 \</html>  
+
+- copier 000-default.conf et modifier les lignes indiqués (nano)
+
+>      # cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/www.wt11.ephec-ti.be.conf
+
+
+ServerAdmin admin@wt11.ephec-ti.be  
+DocumentRoot /var/www/www.wt11.ephec-ti.be/public_html  
+ServerName wt11.ephec-ti.be  
+ServerAlias www.wt11.ephec-ti.be  
+
+>      # cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/b2b.wt11.ephec-ti.be.conf
+
+
+ServerAdmin admin@wt11.ephec-ti.be  
+DocumentRoot /var/www/b2b.wt11.ephec-ti.be/public_html  
+ServerName wt11.ephec-ti.be  
+ServerAlias b2b.wt11.ephec-ti.be  
+
+>      # cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/intranet.wt11.ephec-ti.be.conf
+
+
+ServerAdmin admin@wt11.ephec-ti.be  
+DocumentRoot /var/www/intranet.wt11.ephec-ti.be/public_html  
+ServerName wt11.ephec-ti.be  
+ServerAlias intranet.wt11.ephec-ti.be  
+
