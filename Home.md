@@ -63,13 +63,15 @@ zone "wt11.ephec-ti.be"{
       \# mkdir /var/www/www.ephec-ti.be/public_html  
       \# nano  /var/www/www.ephec-ti.be/public_html/index.html  
 
+exemple de page:  
 \<html>  
   \<head>  
     \<title>Welcome to wt11</title>  
   \</head>  
   \<body>  
     \<h1>Success!  woodytoys is working!</h1>  
-        \<p> (www)</p>  
+    \<p> (www)</p>  
   \</body>  
 \</html>  
+
 
