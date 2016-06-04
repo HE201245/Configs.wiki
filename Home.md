@@ -64,7 +64,7 @@ zone "wt11.ephec-ti.be"{
 
       \# apt-get install apache2
 
-- créer les dossiers et y placer les pages web 
+- créer les dossiers et y placer les pages web  
 
 
       \# mkdir /var/www/www.ephec-ti.be/public_html  
@@ -82,8 +82,8 @@ zone "wt11.ephec-ti.be"{
 \</html>  
 
 
-      \# mkdir /var/www/b2b.ephec-ti.be/public_html  
-      \# nano  /var/www/b2b.ephec-ti.be/public_html/index.html  
+      # mkdir /var/www/b2b.ephec-ti.be/public_html  
+      # nano  /var/www/b2b.ephec-ti.be/public_html/index.html  
 
 \- exemple de page:  
 \<html>  
