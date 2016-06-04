@@ -1,5 +1,8 @@
 Bienvenu sur notre wiki!
 
-# header 1
+# Installation & Configuration 
 
-test 123
+## DNS :
+
+- installer bind 9:
+    $ sudo apt-get install bind9
