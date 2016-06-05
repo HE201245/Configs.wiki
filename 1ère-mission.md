@@ -1,6 +1,6 @@
 Bienvenu sur notre wiki!
 
-# Installation & Configuration 
+# Mettre en place un service web 
 
 ## DNS :
 - installer bind 9
